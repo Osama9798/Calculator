@@ -1,0 +1,60 @@
+body {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.calculator-box {
+  width: 400px;
+  height: 600px;
+  background-color: rgb(95, 95, 95);
+  margin-top: 9vh;
+  border-radius: 10px;
+  box-shadow: 0px 3px 6px 0px rgba(0, 0, 0, 0.15),
+    0px 2px 4px 0px rgba(0, 0, 0, 0.12); /* Give the calculator some depth off the page */
+  overflow: hidden;
+}
+.display-screen {
+  width: 92%;
+  height: 17%;
+  background-color: lightblue;
+  margin-left: 5%;
+  margin-top: 5%;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  overflow: hidden;
+}
+.button-rows {
+  display: flex;
+  width: 100%;
+  gap: 20%;
+  margin-left: 14%;
+  margin-top: 10%;
+}
+.buttons {
+  background-color: white;
+  width: fit-content;
+  padding: 15px;
+  border-radius: 5px;
+  font-weight: 900;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 3%;
+}
+.zero {
+  margin-top: 7%;
+  margin-left: 45%;
+}
+.operation-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5%;
+  gap: 5%;
+}

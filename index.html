@@ -3,7 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
-  <body></body>
+  <body>
+    <div class="calculator-box">
+      <div class="display-screen">
+        <p id="display-operations"></p>
+        <p id="display-result"></p>
+      </div>
+      <div class="button-container">
+        <div class="button-rows">
+          <button id="numButton" class="buttons">1</button>
+          <button id="numButton" class="buttons">2</button>
+          <button id="numButton" class="buttons">3</button>
+        </div>
+        <div class="button-rows">
+          <button id="numButton" class="buttons">4</button>
+          <button id="numButton" class="buttons">5</button>
+          <button id="numButton" class="buttons">6</button>
+        </div>
+        <div class="button-rows">
+          <button id="numButton" class="buttons">7</button>
+          <button id="numButton" class="buttons">8</button>
+          <button id="numButton" class="buttons">9</button>
+        </div>
+        <button id="numButton" class="zero buttons">0</button>
+      </div>
+      <div class="operation-buttons">
+        <button id="operationBtn" class="plus buttons">+</button>
+        <button id="operationBtn" class="minus buttons">-</button>
+        <button id="operationBtn" class="multi buttons">x</button>
+        <button id="operationBtn" class="divide buttons">/</button>
+        <button id="operationBtn" class="factorial buttons">^</button>
+        <button id="operationBtn" class="equal buttons">=</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
